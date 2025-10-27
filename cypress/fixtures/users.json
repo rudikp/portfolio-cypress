@@ -1,0 +1,6 @@
+[
+  { "label": "valid",   "username": "standard_user", "password": "secret_sauce", "expected": "pass" },
+  { "label": "locked",  "username": "locked_out_user", "password": "secret_sauce", "expected": "locked" },
+  { "label": "wrong",   "username": "standard_user", "password": "salah", "expected": "error" },
+  { "label": "empty",   "username": "", "password": "", "expected": "error" }
+]

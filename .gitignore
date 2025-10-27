@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Cypress artifacts
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Reports (kalau nanti pakai)
+allure-results/
+allure-report/
+mochawesome-report/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
